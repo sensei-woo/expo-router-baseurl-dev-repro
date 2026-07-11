@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "expo-router-baseurl-dev-repro",
+    "slug": "expo-router-baseurl-dev-repro",
+    "version": "1.0.0",
+    "scheme": "exporouterbaseurldevrepro",
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "baseUrl": "/embed"
+    }
+  }
+}
